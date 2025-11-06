@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Car_Center_Ashraf/1.0.0": {
+        "runtime": {
+          "Car_Center_Ashraf.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Car_Center_Ashraf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\bin\Debug\net8.0\Car_Center_Ashraf.exe
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\bin\Debug\net8.0\Car_Center_Ashraf.deps.json
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\bin\Debug\net8.0\Car_Center_Ashraf.runtimeconfig.json
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\bin\Debug\net8.0\Car_Center_Ashraf.dll
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\bin\Debug\net8.0\Car_Center_Ashraf.pdb
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\obj\Debug\net8.0\Car_Center_Ashraf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\obj\Debug\net8.0\Car_Center_Ashraf.AssemblyInfoInputs.cache
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\obj\Debug\net8.0\Car_Center_Ashraf.AssemblyInfo.cs
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\obj\Debug\net8.0\Car_Center_Ashraf.csproj.CoreCompileInputs.cache
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\obj\Debug\net8.0\Car_Center_Ashraf.dll
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\obj\Debug\net8.0\refint\Car_Center_Ashraf.dll
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\obj\Debug\net8.0\Car_Center_Ashraf.pdb
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\obj\Debug\net8.0\Car_Center_Ashraf.genruntimeconfig.cache
+C:\Users\student\source\repos\Car_Center_Ashraf\Car_Center_Ashraf\obj\Debug\net8.0\ref\Car_Center_Ashraf.dll
